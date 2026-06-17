@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- OPEN GRAPH - Lo que aparece al compartir el link -->
+<title>Colegio Saberes – Bachillerato Solo los Sábados</title>
+<meta name="description" content="¿No terminaste el bachillerato? ¡Esta es tu oportunidad! Estudia solo los sábados. 2 grados en 1 año · Desde $99.000/mes · Llámanos: 320 791 6222">
+
+<meta property="og:title" content="🎓 Colegio Saberes – Bachillerato Sabatino">
+<meta property="og:description" content="¿No terminaste el bachillerato? Estudia solo los sábados. 2 grados en 1 año · Desde $99.000/mes · Info: 320 791 6222">
+<meta property="og:image" content="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200&h=630&fit=crop&crop=faces">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="🎓 Colegio Saberes – Bachillerato Sabatino">
+<meta name="twitter:description" content="Estudia solo los sábados. 2 grados en 1 año · Desde $99.000/mes">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200&h=630&fit=crop&crop=faces">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Open Sans', sans-serif;
+    background: #e8e8e8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  .flyer {
+    width: 100%;
+    max-width: 480px;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+  }
+  .header {
+    background: linear-gradient(135deg, #0a3d8f 0%, #1565c0 60%, #0d7a3e 100%);
+    padding: 28px 30px 20px;
+    text-align: center;
+  }
+  .logo-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+  }
+  .logo-icon {
+    width: 52px; height: 52px;
+    background: #fff; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 26px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    flex-shrink: 0;
+  }
+  .colegio-name {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900; font-size: 28px; color: #fff; letter-spacing: 1px;
+  }
+  .colegio-name span { color: #7deb9a; }
+  .tagline-header {
+    font-size: 11px; color: rgba(255,255,255,0.75);
+    letter-spacing: 2px; text-transform: uppercase; margin-top: 3px;
+  }
+  .hook {
+    background: #f0f7ff;
+    padding: 32px 30px 20px;
+    text-align: center;
+  }
+  .hook-question {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900; font-size: 26px; color: #0a3d8f; line-height: 1.2; margin-bottom: 10px;
+  }
+  .hook-sub { font-size: 15px; color: #444; line-height: 1.6; max-width: 360px; margin: 0 auto; }
+  .hook-sub strong { color: #0d7a3e; }
+  .badge-row { display: flex; justify-content: center; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+  .badge {
+    color: #fff; font-family: 'Montserrat', sans-serif;
+    font-weight: 700; font-size: 13px;
+    padding: 8px 16px; border-radius: 50px;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .badge.blue { background: #0a3d8f; }
+  .badge.green { background: #0d7a3e; }
+  .price-section {
+    background: linear-gradient(135deg, #0a3d8f, #0d7a3e);
+    padding: 28px 30px; text-align: center; margin-top: 0;
+  }
+  .price-label { font-size: 12px; color: rgba(255,255,255,0.8); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px; }
+  .price-amount { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 62px; color: #fff; line-height: 1; }
+  .price-amount sup { font-size: 28px; vertical-align: top; margin-top: 10px; display: inline-block; }
+  .price-per { font-size: 14px; color: rgba(255,255,255,0.85); margin-top: 6px; }
+  .price-note {
+    background: rgba(255,255,255,0.15); border-radius: 8px;
+    padding: 8px 16px; margin-top: 14px; display: inline-block;
+    font-size: 13px; color: #fff; font-weight: 600;
+  }
+  .features { padding: 24px 28px; background: #fff; }
+  .features-title {
+    font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 12px;
+    color: #0a3d8f; letter-spacing: 2px; text-transform: uppercase;
+    margin-bottom: 14px; text-align: center;
+  }
+  .feature-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .feature-item {
+    display: flex; align-items: flex-start; gap: 10px;
+    background: #f4f9ff; border-radius: 10px; padding: 12px;
+  }
+  .feature-icon { font-size: 22px; flex-shrink: 0; line-height: 1; }
+  .feature-text { font-size: 13px; color: #555; line-height: 1.4; }
+  .feature-text strong { display: block; font-weight: 700; color: #0a3d8f; font-size: 13px; margin-bottom: 2px; }
+  .contact { background: #0a3d8f; padding: 24px 30px; text-align: center; }
+  .contact-label { font-size: 11px; color: rgba(255,255,255,0.7); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px; }
+  .contact-phone { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 30px; color: #7deb9a; letter-spacing: 1px; }
+  .contact-social { font-size: 13px; color: rgba(255,255,255,0.7); margin-top: 6px; }
+  .contact-social span { color: #fff; font-weight: 600; }
+  .cta-button {
+    display: inline-block; margin-top: 16px;
+    background: #7deb9a; color: #0a3d8f;
+    font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 15px;
+    padding: 14px 36px; border-radius: 50px;
+    text-decoration: none; letter-spacing: 0.5px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+  }
+  .footer-strip {
+    background: #0d7a3e; padding: 10px; text-align: center;
+    font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 12px;
+    color: rgba(255,255,255,0.9); letter-spacing: 1.5px; text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+<div class="flyer">
+
+  <div class="header">
+    <div class="logo-row">
+      <div class="logo-icon">📚</div>
+      <div>
+        <div class="colegio-name">Colegio <span>Saberes</span></div>
+        <div class="tagline-header">Institución educativa · Resolución 1586</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hook">
+    <div class="hook-question">¿No terminaste<br>el bachillerato?</div>
+    <p class="hook-sub">
+      ¡Esta es tu segunda oportunidad! Valida tu bachillerato
+      <strong>solo los sábados</strong> y cambia tu futuro sin descuidar tu semana.
+    </p>
+    <div class="badge-row">
+      <div class="badge blue">📅 Solo sábados</div>
+      <div class="badge green">🎓 Bachillerato oficial</div>
+    </div>
+  </div>
+
+  <div class="price-section">
+    <div class="price-label">Mensualidad desde</div>
+    <div class="price-amount"><sup>$</sup>99.000</div>
+    <div class="price-per">mensual · cupo limitado</div>
+    <div class="price-note">⚡ 2 grados en 1 año</div>
+  </div>
+
+  <div class="features">
+    <div class="features-title">¿Por qué estudiar con nosotros?</div>
+    <div class="feature-list">
+      <div class="feature-item">
+        <span class="feature-icon">⏰</span>
+        <div class="feature-text"><strong>Solo los sábados</strong>Trabaja o estudia el resto de la semana</div>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">⚡</span>
+        <div class="feature-text"><strong>Avance acelerado</strong>2 grados en un solo año lectivo</div>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">🏛️</span>
+        <div class="feature-text"><strong>Título oficial</strong>Respaldado por el Ministerio de Educación</div>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">💰</span>
+        <div class="feature-text"><strong>Precio accesible</strong>Cuotas desde $99.000 al mes</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact">
+    <div class="contact-label">Más información</div>
+    <div class="contact-phone">320 791 6222</div>
+    <div class="contact-social">Instagram: <span>@colegio_saberes</span></div>
+    <a class="cta-button"
+       href="https://wa.me/573207916222?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20el%20bachillerato%20sabatino"
+       target="_blank">
+      ¡Inscríbete ya! →
+    </a>
+  </div>
+
+  <div class="footer-strip">Tu futuro empieza este sábado 🌟</div>
+
+</div>
+</body>
+</html>
